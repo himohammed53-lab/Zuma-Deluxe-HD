@@ -4,6 +4,14 @@ on:
   push:
     branches: [ master ]
   workflow_dispatch:
+    inputs:
+      release:
+        description: "Publish a release with this version (for example 1.0.0). Empty = only build."
+        required: false
+        default: ""
+
+permissions:
+  contents: write
 
 jobs:
   build:
@@ -51,3 +59,13 @@ jobs:
         with:
           name: ZumaHD-APK
           path: out/ZumaHD.apk
+
+      - name: Publish release
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.release != '' }}
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v${{ inputs.release }}
+          name: Zuma Deluxe HD for Android ${{ inputs.release }}
+          body_path: docs/release-notes-${{ inputs.release }}.md
+          target_commitish: ${{ github.sha }}
+          files: out/ZumaHD.apk

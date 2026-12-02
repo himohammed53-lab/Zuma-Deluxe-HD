@@ -26,6 +26,7 @@ The APK is in **[Releases](../../releases)**. Install it on your Android phone a
 * **Shoot:** lift your finger, or simply tap anywhere.
 * **Swap balls:** tap the frog.
 * Large, easy buttons; no accidental shots from the menu bar or the screen edges.
+* A finger resting on the black side bars is ignored — another finger still aims and shoots.
 
 ### Arabic language — اللغة العربية
 * The whole game can be switched to Arabic from **Options**: menus, stones, buttons,
@@ -37,12 +38,18 @@ The APK is in **[Releases](../../releases)**. Install it on your Android phone a
 ### Players (accounts)
 * **ACCOUNTS** stone on the main menu: up to 6 players, each with their own progress.
 * Create, choose and delete players.
+* The keyboard opens only when you tap the name box.
 
 ### Levels
 * Levels are **locked** like in the original game — win a level to open the next one.
 * After a win: **NEXT** (go straight to the next level) or **MAIN MENU**.
 * After a loss: **TRY AGAIN** or **LEAVE**.
-* Four difficulty levels.
+* Four difficulties that grow from the first level to the last, like the original game:
+  * **Easy** — relaxed.
+  * **Medium** — normal, fun play.
+  * **Hard** — a real challenge: faster, more balls and colours, fewer power-ups.
+  * **Extreme** — very hard (one more colour every level, up to 6), but never impossible.
+* The number of balls follows the length of each map's path, so short paths never get crowded.
 
 ### Power-ups (like the original Zuma)
 Special balls appear in the chain from time to time. Destroy them to get:
@@ -51,10 +58,15 @@ Special balls appear in the chain from time to time. Destroy them to get:
 * **Slow down** — the chain slows down for a few seconds.
 * **Bomb** — the frog gets a bomb: shoot it anywhere to blow up all nearby balls.
 
+Power-ups never appear at the very start of a level, come one at a time, and stay on their
+ball for a while before they fade. When the chain gets close to the skull, Reverse and Slow
+come more often. Harder difficulties get fewer power-ups.
+
 ### Fixes
 * Balls no longer leave their track on phones (ARM processors).
 * No freeze when tapping during the end-of-level explosions.
-* Smooth start of levels, several old bugs fixed.
+* Fixed a crash at the start of levels with long names.
+* Smooth start of levels, and several old memory bugs fixed.
 
 ## Media
 ![Zuma Deluxe HD screenshot](https://github.com/GalaxyShad/Zuma-Deluxe-HD/assets/52833080/a84a71f4-385a-4d01-b4ce-b9ccf47d6f85)
